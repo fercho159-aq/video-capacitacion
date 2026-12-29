@@ -1,0 +1,3 @@
+s01|Sistema de ventas: qué cambió para mostrador.
+s02|Para reservar, escriba nombre y teléfono. Después, oprima Guardar.
+s03|Antes de guardar, revise el teléfono: el WhatsApp sale solo. Gracias.
